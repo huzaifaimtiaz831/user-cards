@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@theme {
+  --default-font-family: antialiased;
+}
+
+@layer utilities {
+  body {
+    @apply bg-gradient-to-br from-black via-slate-950 to-blue-950 min-h-screen text-slate-200;
+  }
+}
